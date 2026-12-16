@@ -1,9 +1,29 @@
-# SaaS Sales BI — AI-Powered Sales Intelligence Platform
+# 📊 MIS SaaS — Sales BI (v0.1)
+
+> Upload a sales file (CSV or Excel), let the app **detect the columns automatically**, and get an instant KPI dashboard. Built for small Indian businesses that still report from spreadsheets.
+
+**Status:** Prototype · Earlier versions: [MIS_SAAS](https://github.com/satyendraprajapati/MIS_SAAS) (Streamlit) and [mis-saas](https://github.com/satyendraprajapati/mis-saas) (first full-stack attempt)
+
+## ✨ Features
+
+- Register / login with JWT tokens (access + refresh)
+- Upload CSV or XLSX sales data
+- **Column detector:** recognises date, amount, product and region columns, even with different header names
+- Dashboard API and React dashboard page with charts
+- Unit tests for the file parser and column detector (pytest)
+
+## 🛠️ Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Backend | FastAPI, SQLAlchemy, Alembic, PostgreSQL, pandas |
+| Frontend | React + TypeScript, Vite, Tailwind CSS, React Query, Zustand, Recharts |
+| Deploy configs | Render, Railway |
 
 ## Folder Structure
 
 ```
-SAAS_SALES_PROJECT/
+MIS_SAASV01/
 ├── backend/
 │   ├── app/
 │   │   ├── api/routes/       # FastAPI route handlers
@@ -63,8 +83,8 @@ copy .env.example .env        # Windows
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-Backend runs at: http://localhost:8000
-API docs (Swagger): http://localhost:8000/docs
+Backend runs at: <http://localhost:8000>
+API docs (Swagger): <http://localhost:8000/docs>
 
 ## Setup — Frontend
 
@@ -79,7 +99,7 @@ npm install
 npm run dev
 ```
 
-Frontend runs at: http://localhost:5173
+Frontend runs at: <http://localhost:5173>
 
 ## API Endpoints
 
